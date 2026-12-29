@@ -1,20 +1,8 @@
-# ❤ Nosso Tempo Juntos
+# Nosso Tempo Juntos
 
 Site de casal com contador do tempo juntos, fotos, músicas e surpresas. Funciona direto no GitHub Pages, sem servidor.
 
-## Funções
-
-- **Contador completo:** anos, meses, dias, horas, minutos e segundos, contados pelo calendário. Mostra também o total de dias e de horas.
-- **Próximo marco:** "Faltam 9 dias para completarmos 5 meses", contando os mêsversários, os aniversários e cada centena de dias. No dia, aparece uma comemoração com corações.
-- **Data no futuro:** vira uma contagem regressiva.
-- **Fotos:**
-  - Podem ser arquivos da pasta, links de redes sociais ou fotos adicionadas pelo celular.
-  - Trocam sozinhas, dá para arrastar no celular e tocar para ver em tela cheia.
-- **Várias músicas:** botões para escolher entre Spotify, YouTube, Deezer, Apple Music e SoundCloud.
-- **Cartinha:** abre num envelope e o texto aparece como se estivesse sendo escrito.
-- **"Por que eu te amo?":** sorteia uma frase a cada toque.
-- **Compartilhar:** envia o link do site pelo celular.
-- **Botão ⚙ Personalizar:** muda tudo pela própria página, sem mexer no código.
+O site conta o tempo juntos, avisa quanto falta para o próximo mêsversário ou aniversário, passa as fotos e toca as músicas do casal. Também tem uma cartinha e um botão que sorteia frases. Se a data for no futuro, vira contagem regressiva.
 
 ## Como personalizar
 
