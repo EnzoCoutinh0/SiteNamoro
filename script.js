@@ -1,9 +1,7 @@
 (() => {
     "use strict";
 
-    /* =====================================================================
-       UTILITÁRIOS
-       ===================================================================== */
+    /* UTILITÁRIOS */
     const $ = seletor => document.querySelector(seletor);
     const sorteio = lista => lista[Math.floor(Math.random() * lista.length)];
     const reduzirMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -50,11 +48,9 @@
         }
     }
 
-    /* =====================================================================
-       CONFIGURAÇÃO
+    /* CONFIGURAÇÃO
        Ordem de prioridade: link compartilhado (#c=...) → salvo neste
-       navegador → config.js
-       ===================================================================== */
+       navegador → config.js */
     const PADRAO = {
         titulo: "Nosso Tempo Juntos",
         nome1: "",
@@ -159,11 +155,9 @@
     let { cfg, origem } = carregarConfig();
     if (origem === "local") colocarLinkNaBarra(cfg);
 
-    /* =====================================================================
-       LINKS DE FOTOS E MÚSICAS
+    /* LINKS DE FOTOS E MÚSICAS
        Só gera iframes de endereços conhecidos (Instagram, Spotify...),
-       nunca de um link qualquer.
-       ===================================================================== */
+       nunca de um link qualquer. */
     function lerUrl(textoUrl) {
         try {
             const u = new URL(textoUrl);
@@ -303,11 +297,9 @@
         return { erro: "Site de música não reconhecido" };
     }
 
-    /* =====================================================================
-       CONTADOR
+    /* CONTADOR
        Conta anos e meses pelo calendário (20/06 → 20/07 = 1 mês),
-       não por média de 30 dias.
-       ===================================================================== */
+       não por média de 30 dias. */
     function somarMeses(data, n) {
         const d = new Date(data.getTime());
         const dia = d.getDate();
@@ -434,9 +426,7 @@
             : `${faltam === 1 ? "Falta 1 dia" : `Faltam ${faltam} dias`} para completarmos ${proximo.nome} 💞`;
     }
 
-    /* =====================================================================
-       FOTOS
-       ===================================================================== */
+    /* FOTOS */
     const slider = $("#slider");
     const sliderFundo = $("#sliderFundo");
     const pontos = $("#pontos");
@@ -588,7 +578,7 @@
         if (e.target.matches("img.slide.ativo")) abrirLightbox();
     });
 
-    /* ---------- Foto em tela cheia ---------- */
+    /* Foto em tela cheia */
     const lightbox = $("#lightbox");
     const lbImagem = $("#lbImagem");
 
@@ -619,9 +609,7 @@
         lbToqueX = null;
     });
 
-    /* =====================================================================
-       MÚSICAS
-       ===================================================================== */
+    /* MÚSICAS */
     const listaMusicas = $("#listaMusicas");
     const player = $("#player");
     let musicas = [];
@@ -669,9 +657,7 @@
         }));
     }
 
-    /* =====================================================================
-       CARTINHA, MOTIVOS E COMPARTILHAR
-       ===================================================================== */
+    /* CARTINHA, MOTIVOS E COMPARTILHAR */
     const modalCarta = $("#modalCarta");
     const envelope = $("#envelope");
     const papel = $("#papel");
@@ -747,9 +733,7 @@
         avisar(await copiar(link) ? `Link copiado com as suas mudanças${semFotosDoAparelho}` : "Não consegui copiar o link");
     });
 
-    /* =====================================================================
-       JANELAS (cartinha, foto ampliada, personalizar)
-       ===================================================================== */
+    /* JANELAS (cartinha, foto ampliada, personalizar) */
     let focoAnterior = null;
 
     function abrirModal(modal) {
@@ -789,9 +773,7 @@
         if (e.key === "ArrowLeft") mudarFoto(-1);
     });
 
-    /* =====================================================================
-       FOTOS DO APARELHO (ficam salvas no navegador, IndexedDB)
-       ===================================================================== */
+    /* FOTOS DO APARELHO (ficam salvas no navegador, IndexedDB) */
     const banco = {
         abrir() {
             return new Promise((ok, erro) => {
@@ -844,9 +826,7 @@
         }
     }
 
-    /* =====================================================================
-       PERSONALIZAR
-       ===================================================================== */
+    /* PERSONALIZAR */
     const painel = $("#painel");
     const form = $("#formPainel");
     const campo = id => document.getElementById(id);
@@ -1019,9 +999,7 @@
         abrirModal(painel);
     });
 
-    /* =====================================================================
-       APLICAR A CONFIGURAÇÃO NA TELA
-       ===================================================================== */
+    /* APLICAR A CONFIGURAÇÃO NA TELA */
     function aplicar() {
         $("#titulo").textContent = cfg.titulo;
         document.title = cfg.titulo;
@@ -1046,9 +1024,7 @@
         montarMusicas();
     }
 
-    /* =====================================================================
-       EFEITOS: corações, explosões, estrelas e flores
-       ===================================================================== */
+    /* EFEITOS: corações, explosões, estrelas e flores */
     const camada = $("#coracoes");
     const simbolos = ["❤", "❤", "❤", "💗", "💕", "💖"];
     const cores = ["#ff4d6d", "#ff758f", "#c9184a", "#ff8fa3", "#ffb3c1"];
@@ -1141,9 +1117,7 @@
         }
     }
 
-    /* =====================================================================
-       INÍCIO
-       ===================================================================== */
+    /* INÍCIO */
     montarFundo();
     aplicar();
     setInterval(atualizarContador, 1000);

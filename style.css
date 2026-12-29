@@ -28,7 +28,7 @@ body.travado { overflow: hidden; }
 
 button { font: inherit; }
 
-/* ---------- Fundo ---------- */
+/* Fundo */
 .fundo {
     position: fixed;
     inset: 0;
@@ -80,7 +80,7 @@ button { font: inherit; }
     to   { transform: translateY(-18px) rotate(calc(var(--r) + 25deg)); }
 }
 
-/* ---------- Corações ---------- */
+/* Corações */
 .camada-coracoes {
     position: fixed;
     inset: 0;
@@ -122,7 +122,7 @@ button { font: inherit; }
     100% { transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(1.1) rotate(var(--giro)); opacity: 0; }
 }
 
-/* ---------- Cartão principal ---------- */
+/* Cartão principal */
 .container {
     position: relative;
     z-index: 10;
@@ -216,7 +216,7 @@ h1 {
     28% { transform: scale(1.12); }
 }
 
-/* ---------- Contador ---------- */
+/* Contador */
 .counter-box {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -286,7 +286,7 @@ h1 {
     animation: brilhar 3s linear infinite;
 }
 
-/* ---------- Fotos ---------- */
+/* Fotos */
 .slider-container {
     position: relative;
     width: 100%;
@@ -429,7 +429,7 @@ img.slide { cursor: zoom-in; }
     background: rgba(0, 0, 0, 0.55);
 }
 
-/* ---------- Música ---------- */
+/* Música */
 .musicas {
     display: flex;
     gap: 8px;
@@ -465,7 +465,7 @@ img.slide { cursor: zoom-in; }
 }
 .player iframe { display: block; border: 0; width: 100%; }
 
-/* ---------- Botões extras ---------- */
+/* Botões extras */
 .extras {
     display: flex;
     flex-wrap: wrap;
@@ -513,7 +513,7 @@ img.slide { cursor: zoom-in; }
     color: rgba(255, 214, 222, 0.55);
 }
 
-/* ---------- Engrenagem ---------- */
+/* Engrenagem */
 .engrenagem {
     position: fixed;
     right: 16px;
@@ -532,7 +532,7 @@ img.slide { cursor: zoom-in; }
 }
 .engrenagem:hover, .engrenagem:focus-visible { opacity: 1; transform: rotate(60deg); outline: none; }
 
-/* ---------- Janelas ---------- */
+/* Janelas */
 .modal {
     position: fixed;
     inset: 0;
@@ -741,7 +741,7 @@ img.slide { cursor: zoom-in; }
 
 .acoes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
 
-/* ---------- Aviso rápido ---------- */
+/* Aviso rápido */
 .toast {
     position: fixed;
     left: 50%;

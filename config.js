@@ -1,10 +1,7 @@
-/* =====================================================================
-   CONFIGURAÇÃO DO SITE
-   ---------------------------------------------------------------------
+/* CONFIGURAÇÃO DO SITE
    Tudo o que aparece no site é definido aqui. Você também pode mudar
    tudo pelo botão ⚙ (Personalizar) no canto da tela e depois usar
-   "Copiar para o config.js" para colar o resultado neste arquivo.
-   ===================================================================== */
+   "Copiar para o config.js" para colar o resultado neste arquivo. */
 window.CONFIG_SITE = {
     // Título grande do topo
     titulo: "Nosso Tempo Juntos",
